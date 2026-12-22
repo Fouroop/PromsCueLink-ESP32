@@ -1,0 +1,6 @@
+{
+  "name": "CueLink ESP32 提词器",
+  "description": "面向 ESP32 外接屏幕的智能蓝牙提词器控制台，支持手机端发送文稿、AI 语音检测自动滚动、重点标注、自动调速与实时 BLE 同步控制。",
+  "requestFramePermissions": ["microphone", "bluetooth"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
